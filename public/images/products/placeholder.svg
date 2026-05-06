@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#f1e7d7"/>
+  <circle cx="300" cy="175" r="82" fill="#d7b98c"/>
+  <path d="M267 118c30 49 75 68 38 124-33-32-55-64-38-124Z" fill="#7d5a37" opacity=".82"/>
+  <rect x="220" y="260" width="160" height="76" rx="16" fill="#fff" opacity=".9"/>
+  <text x="300" y="305" text-anchor="middle" font-family="Arial" font-size="24" fill="#7d5a37">AromaShop</text>
+</svg>

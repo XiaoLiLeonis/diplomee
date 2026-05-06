@@ -1,0 +1,46 @@
+### Health
+GET http://127.0.0.1:8000/api/v1/health
+
+### Product sync
+POST http://127.0.0.1:8000/api/v1/products/sync
+Content-Type: application/json
+X-API-Key: change-me-1c-api-key
+
+{
+  "external_id": "1C-EO-MNT-10",
+  "category_id": 1,
+  "name": "Эфирное масло мяты 10 мл",
+  "botanical_name": "Mentha piperita",
+  "description": "Свежий мятный аромат для ароматерапии.",
+  "extraction_method": "Паровая дистилляция",
+  "country_of_origin": "Индия",
+  "volume_ml": 10,
+  "price": 390,
+  "stock_quantity": 11,
+  "is_active": true
+}
+
+### Stock sync
+POST http://127.0.0.1:8000/api/v1/stocks/sync
+Content-Type: application/json
+X-API-Key: change-me-1c-api-key
+
+{"external_id":"1C-EO-LAV-10","stock_quantity":25}
+
+### Price sync
+POST http://127.0.0.1:8000/api/v1/prices/sync
+Content-Type: application/json
+X-API-Key: change-me-1c-api-key
+
+{"external_id":"1C-EO-LAV-10","price":540}
+
+### Pending orders
+GET http://127.0.0.1:8000/api/v1/orders/pending
+X-API-Key: change-me-1c-api-key
+
+### Sync result
+POST http://127.0.0.1:8000/api/v1/orders/1/sync-result
+Content-Type: application/json
+X-API-Key: change-me-1c-api-key
+
+{"success":true,"one_c_order_id":"1C-ORDER-000001","message":"Заказ создан в 1С"}
